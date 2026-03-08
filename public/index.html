@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" class="">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Syne:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <!-- GDGoCBowen30DayChallenge Day 19 -->
+    <title>Random User Loader</title>
+  </head>
+  <body
+    class="font-['DM_Mono'] h-screen flex justify-center items-center bg-gradient-to-r from-slate-300 to-gray-300 dark:from-slate-600 dark:to-gray-600 font-bold transition-colors duration-700"
+  >
+    <section
+      class="w-[85%] md:w-[50%] min-h-[30rem] bg-slate-400 dark:bg-slate-700 rounded-xl flex flex-col justify-center items-center gap-6 dark:text-white transition-colors duration-700 p-8"
+    >
+      <p
+        id="errorMessage"
+        class="text-red-200 bg-red-600 px-4 py-2 rounded-lg hidden text-center"
+      ></p>
+      <p class="text-xl animate-pulse hidden" id="loadingScreen">Loading...</p>
+      <div
+        class="flex flex-col justify-center items-center gap-6 opacity-0 transition-opacity duration-700 ease-in-out hidden"
+        id="userCard"
+      >
+        <img
+          src=""
+          alt=""
+          id="userPicture"
+          class="rounded-full w-32 h-32 object-cover ring-4 ring-white dark:ring-slate-500 shadow-lg"
+        />
+        <h1 class="text-2xl" id="userName"></h1>
+        <p class="text-xl opacity-70" id="userCountry"></p>
+      </div>
+      <div class="flex gap-4 flex-wrap justify-center">
+        <button
+          class="w-fit bg-gray-600 dark:bg-slate-950 text-white py-2 px-6 rounded-xl text-xl cursor-pointer hover:opacity-80 active:scale-95 transition-all duration-500 disabled:opacity-50 disabled:cursor-not-allowed"
+          id="getData"
+        >
+          Get Random User
+        </button>
+      </div>
+    </section>
+    <script src="script.js" type="module"></script>
+  </body>
+</html>
